@@ -1,3 +1,4 @@
+#!/bin/env bash
 # Copyright (c) 2016-present Sven Greb <development@svengreb.de>
 # This source code is licensed under the MIT license found in the license file.
 
@@ -35,7 +36,7 @@ __load() {
   fi
 
   if [ -z "$date_format" ]; then
-    tmux set-environment -g NORD_TMUX_STATUS_DATE_FORMAT "%Y-%m-%d"
+    tmux set-environment -g NORD_TMUX_STATUS_DATE_FORMAT "%d.%m.%Y"
   else
     tmux set-environment -g NORD_TMUX_STATUS_DATE_FORMAT "$date_format"
   fi
